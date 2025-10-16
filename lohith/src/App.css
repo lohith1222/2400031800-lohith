@@ -1,0 +1,77 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+.calendar-container {
+  text-align: center;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 600px;
+}
+
+h2 {
+  color: #333;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.day {
+  padding: 15px 0;
+  background-color: #e9ecef;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.day:hover {
+  background-color: #cfe2ff;
+}
+
+.selected {
+  background-color: #4a90e2;
+  color: white;
+  font-weight: bold;
+}
+
+.has-event {
+  border: 2px solid #4a90e2;
+}
+
+.event-details {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.event-card {
+  background-color: #e9f5ff;
+  margin: 10px 0;
+  padding: 12px;
+  border-left: 4px solid #4a90e2;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.event-card h4 {
+  margin: 0;
+  color: #0b5ed7;
+}
+
+.event-card p {
+  margin: 5px 0 0;
+  color: #333;
+}
